@@ -45,6 +45,7 @@ No two pairs are exactly the same.
 There exists a valid arrangement of pairs.
 */
 
+
 class Solution {
     public int[][] validArrangement(int[][] pairs) {
         int n = pairs.length;
